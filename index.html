@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matt | Personal Site</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #161a22;
+      --text: #e8eaed;
+      --muted: #9aa3b2;
+      --accent: #7aa2f7;
+      --border: #232834;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    header {
+      margin-bottom: 56px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #bb9af7);
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .tagline {
+      color: var(--muted);
+      margin: 0;
+      font-size: 1.05rem;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 0 0 16px;
+      font-weight: 600;
+    }
+
+    p { margin: 0 0 12px; }
+
+    ul.projects {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul.projects li {
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    ul.projects strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    ul.projects span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    a:hover { border-bottom-color: var(--accent); }
+
+    footer {
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="avatar" aria-hidden="true"></div>
+      <h1>Hi, I'm Matt.</h1>
+      <p class="tagline">Builder, tinkerer, and occasional writer.</p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        I work on software that helps teams move faster — currently focused on
+        automation, AI agents, and tools that quietly do their job in the
+        background.
+      </p>
+      <p>
+        When I'm not writing code, you'll find me reading, walking, or
+        sketching out the next idea on a whiteboard.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <strong>Hermes Standup</strong>
+          <span>Watches Fireflies for new standup meetings and emails a summary.</span>
+        </li>
+        <li>
+          <strong>Side experiments</strong>
+          <span>Small tools and prototypes — ask me about them.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Elsewhere</h2>
+      <div class="links">
+        <a href="https://github.com/mattgodoflight">GitHub</a>
+        <a href="mailto:hello@example.com">Email</a>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Matt. Built with HTML and a little CSS.
+    </footer>
+  </main>
+</body>
+</html>
