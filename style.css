@@ -8,8 +8,8 @@
   --border: #2a2a2a;
   --text: #e8e8e8;
   --text-muted: #888;
-  --accent: #c8a96e;
-  --accent-dim: rgba(200, 169, 110, 0.12);
+  --accent: #5de0b3;
+  --accent-dim: rgba(93, 224, 179, 0.12);
   --radius: 10px;
   --max-w: 780px;
 }
@@ -85,7 +85,37 @@ nav a.active { color: var(--accent); }
   padding: 80px 0 60px;
 }
 
-.hero-content { max-width: 560px; }
+.hero-layout {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.hero-photo {
+  flex-shrink: 0;
+}
+
+.hero-photo img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--border);
+  display: block;
+}
+
+.hero-content { max-width: 480px; }
+
+h2 a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 1px;
+  transition: color 0.2s;
+}
+
+h2 a:hover { color: var(--accent); }
 
 .eyebrow {
   font-size: 13px;
@@ -97,10 +127,11 @@ nav a.active { color: var(--accent); }
 }
 
 h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(42px, 7vw, 64px);
-  font-weight: 600;
-  line-height: 1.1;
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
   color: #fff;
   margin-bottom: 10px;
 }
@@ -166,9 +197,10 @@ h2 {
 }
 
 .section-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 28px;
-  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   color: #fff;
   margin-bottom: 48px;
   position: relative;
@@ -259,11 +291,11 @@ h2 {
   margin-top: 2px;
 }
 
-.cosine { background: rgba(200, 169, 110, 0.18); color: var(--accent); }
-.lites  { background: rgba(120, 180, 220, 0.15); color: #78b4dc; }
-.delta  { background: rgba(160, 210, 160, 0.15); color: #90c890; }
-.dp     { background: rgba(200, 140, 180, 0.15); color: #c88cb4; }
-.umn    { background: rgba(200, 50, 50, 0.15);   color: #c85050; }
+.cosine { background: rgba(93, 224, 179, 0.15); color: var(--accent); }
+.lites  { background: rgba(93, 224, 179, 0.10); color: #5de0b3; }
+.delta  { background: rgba(93, 224, 179, 0.08); color: #4ecba3; }
+.dp     { background: rgba(93, 224, 179, 0.06); color: #3fbc93; }
+.umn    { background: rgba(93, 224, 179, 0.10); color: #5de0b3; }
 
 /* Education card */
 .education-card {
@@ -308,9 +340,19 @@ footer p {
 }
 
 /* Responsive */
-@media (max-width: 600px) {
+@media (max-width: 660px) {
   nav ul { gap: 16px; }
   .nav-name { display: none; }
+
+  .hero-layout {
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .hero-photo img { width: 160px; height: 160px; }
+
+  .location { justify-content: center; }
 
   .timeline-item {
     grid-template-columns: 1fr;
