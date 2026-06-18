@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matt Schroeder</title>
+  <meta name="description" content="Matt Schroeder — Co-Founder & CEO at The Cosine. Making lighting design more accessible." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --ink: #0a0a0a;
+      --muted: #6b6b6b;
+      --rule: #ececec;
+      --accent: #ffd400;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue",
+                   Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 96px 28px 120px;
+    }
+
+    /* Header */
+    header { margin-bottom: 72px; }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+      font-weight: 700;
+    }
+
+    .lede {
+      font-size: 1.15rem;
+      color: var(--ink);
+      margin: 0;
+      max-width: 540px;
+    }
+
+    .lede mark {
+      background: linear-gradient(transparent 62%, var(--accent) 62%);
+      color: var(--ink);
+      padding: 0 2px;
+    }
+
+    .meta {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Sections */
+    section { margin-bottom: 64px; }
+
+    h2 {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      font-weight: 600;
+      margin: 0 0 24px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    p { margin: 0 0 14px; }
+
+    /* Experience list */
+    .roles {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .roles li {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 24px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .roles li:last-child { border-bottom: none; }
+
+    .roles .when {
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-variant-numeric: tabular-nums;
+      padding-top: 2px;
+    }
+
+    .roles .title { font-weight: 600; }
+
+    .roles .company { color: var(--muted); font-size: 0.95rem; }
+
+    /* Contact */
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      position: relative;
+      padding-bottom: 2px;
+      background-image: linear-gradient(var(--accent), var(--accent));
+      background-size: 100% 2px;
+      background-repeat: no-repeat;
+      background-position: 0 100%;
+      transition: background-size 0.2s ease;
+    }
+
+    a:hover { background-size: 100% 40%; }
+
+    footer {
+      margin-top: 72px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 520px) {
+      main { padding: 64px 22px 80px; }
+      .roles li {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+      .roles .when { font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Matt Schroeder</p>
+      <h1>Making lighting design more&nbsp;accessible.</h1>
+      <p class="lede">
+        Co-Founder &amp; CEO at <mark>The Cosine</mark>. Fifteen years in
+        architectural lighting — from showroom floors to building a company.
+      </p>
+      <p class="meta">Chicago, Illinois</p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        I started The Cosine in 2021 with a simple idea: lighting design
+        shouldn't be a black box reserved for big budgets and bigger projects.
+        We're building a team and a way of working that brings thoughtful
+        lighting to the spaces — and the people — that have historically been
+        priced out of it.
+      </p>
+      <p>
+        Before The Cosine, I spent a decade on the manufacturer side at
+        Delta Light and Lites On West Soho, working with architects and
+        designers across North America.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <ul class="roles">
+        <li>
+          <span class="when">2021 — Now</span>
+          <span>
+            <span class="title">Co-Founder, CEO</span><br />
+            <span class="company">The Cosine</span>
+          </span>
+        </li>
+        <li>
+          <span class="when">2018 — 2021</span>
+          <span>
+            <span class="title">Business Development Director</span><br />
+            <span class="company">Lites On West Soho</span>
+          </span>
+        </li>
+        <li>
+          <span class="when">2013 — 2018</span>
+          <span>
+            <span class="title">Business Development, USA</span><br />
+            <span class="company">Delta Light</span>
+          </span>
+        </li>
+        <li>
+          <span class="when">2010 — 2012</span>
+          <span>
+            <span class="title">Client Service Manager</span><br />
+            <span class="company">Designer Pages</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p>B.S. in Design — University of Minnesota</p>
+    </section>
+
+    <section>
+      <h2>Elsewhere</h2>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/matttschroeder/">LinkedIn</a>
+        <a href="https://thecosine.com">The Cosine</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Matt Schroeder</span>
+      <span>Chicago</span>
+    </footer>
+  </main>
+</body>
+</html>
